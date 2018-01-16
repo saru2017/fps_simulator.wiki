@@ -16,3 +16,5 @@ git commit -m "[message]"
 ```bash
 git push origin HEAD
 ```
+
+web ページでプルリクエストを出す(ブランチを切っている人のみ)。
